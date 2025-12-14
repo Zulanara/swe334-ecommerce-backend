@@ -1,0 +1,6 @@
+node_modules
+.env
+logs/error.log
+uploads/*
+postgres_data
+Docker volumes
